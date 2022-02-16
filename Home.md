@@ -11,3 +11,4 @@ The intent of this software project is to:
 * Generate easy-to-understand detailed information that can be used in personal trading strategies
 * Provide easy-to-understand source code that can be customized to personal investment criteria
 
+More details can be found at this [product page.](https://www.gammathworks.com/gammathspot)
