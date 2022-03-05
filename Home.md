@@ -12,3 +12,5 @@ The intent of this software project is to:
 * Provide easy-to-understand source code that can be customized to personal investment criteria
 
 More details can be found at this [product page.](https://www.gammathworks.com/gammathspot) If you want to see a practical example of how this tool is being used then checkout this [DIY Investment blog](https://www.gammathworks.com/diy-investment-blog).
+
+If you would like to collaborate on this project then please check the [TBDs](https://github.com/salylgw/gammath_spot/blob/main/CONTRIBUTING.md).
