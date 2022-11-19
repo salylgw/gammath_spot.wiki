@@ -4,6 +4,8 @@
 
 ## The Gammath **S**tock **P**rice-**O**pining **T**ool (SPOT) is a free and open source software for stock technical analysis.
 
+Checkout this [video](https://youtu.be/dxpNFNCnQW0) inviting collaborators.
+
 The intent of this software project is to:
 * Create a free, transparent and comprehensive stock analysis toolset that will help investors worldwide in making their own buy/sell/hold decisions on stocks
 * Provide means to test and verify strategy to avoid investing blindly
