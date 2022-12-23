@@ -4,7 +4,7 @@
 
 ## The Gammath **S**tock **P**rice-**O**pining **T**ool (SPOT) is a free and open source software for stock technical analysis.
 
-Checkout [this](https://github.com/salylgw/gammath_spot/blob/main/BridgeToWallStreet.pdf) one page introduction about #bridgetowallstreet.
+Checkout this one page introduction of [#bridgetowallstreet](https://medium.com/@salylsb/bridge-to-wall-street-5e5c028ee224).
 
 
 The intent of this software project is to:
