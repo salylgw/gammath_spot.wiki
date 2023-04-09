@@ -9,6 +9,7 @@ Checkout this one page introduction of [#bridgetowallstreet](https://medium.com/
 
 The intent of this software project is to:
 * Create a free, transparent and comprehensive stock analysis toolset that will help investors worldwide in making their own buy/sell/hold decisions on stocks
+* Provide a Command Line Interface (CLI) and a Graphical User Interface (GUI)
 * Provide means to test and verify strategy to avoid investing blindly
 * Automate the decision making process
 * Drastically reduce the amount of time it takes to analyze stocks
